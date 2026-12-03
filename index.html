@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Defino o idioma e as configurações da minha página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Escolho o nome que aparece na aba do navegador -->
+    <title>Blog NASA</title>
+
+    <!-- Inicio a estilização do meu blog com CSS -->
+    <style>
+
+        /* Estilizo o corpo da minha página */
+        body {
+            background-color: #EAF2F8;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Estilizo o cabeçalho do meu blog */
+        header {
+            background-color: #183C63;
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 2px solid #183C63;
+            border-radius: 10px;
+        }
+
+        /* Estilizo o conteúdo principal do meu blog */
+        main {
+            background-color: #FFFFFF;
+            color: #183C63;
+            text-align: center;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid #A6C8EE;
+            border-radius: 10px;
+        }
+
+        /* Organizo a imagem e o texto lado a lado */
+        .apresentacao {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        /* Estilizo o tamanho das imagens do meu blog */
+        img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Destaco o nome do autor do meu conteúdo */
+        .artigo-autor {
+            font-weight: bold;
+        }
+
+        /* Estilizo o botão de curtida do meu blog */
+        button {
+            background-color: #183C63;
+            color: #FFFFFF;
+            border: none;
+            padding: 12px 22px;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 10px;
+            margin: 20px;
+            transition: 0.3s;
+        }
+
+        /* Mudo a aparência do botão quando passo o mouse */
+        button:hover {
+            background-color: #285D91;
+            transform: scale(1.08);
+        }
+
+        /* Destaco o número de curtidas */
+        button span {
+            color: #FFFFFF;
+            font-weight: bold;
+        }
+
+        /* Estilizo os títulos do conteúdo */
+        h2 {
+            color: #183C63;
+        }
+
+        /* Estilizo os subtítulos */
+        h3 {
+            color: #285D91;
+        }
+
+        /* Estilizo os parágrafos do meu blog */
+        p {
+            line-height: 1.6;
+        }
+
+        /* Estilizo o rodapé do meu blog */
+        footer {
+            background-color: #183C63;
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+            border: 2px solid #183C63;
+            border-radius: 10px;
+        }
+
+        /* Adapto a apresentação para telas menores */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .apresentacao {
+                flex-direction: column;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Crio o cabeçalho principal do meu blog -->
+    <header>
+        <h1>Explorando o Universo com a NASA</h1>
+        <p>Descubra curiosidades, mistérios e conhecimentos sobre o espaço!</p>
+    </header>
+
+    <!-- Organizo o conteúdo principal do meu blog -->
+    <main>
+
+        <!-- Agrupo a imagem e os textos de apresentação -->
+        <div class="apresentacao">
+
+            <!-- Adiciono uma imagem relacionada à exploração espacial -->
+            <img src="imagem-nasa.png" alt="Astronauta explorando o espaço próximo ao planeta Terra">
+
+            <!-- Agrupo as informações sobre a NASA -->
+            <div>
+
+                <!-- Apresento informações sobre a NASA -->
+                <h2>O que é a NASA?</h2>
+                <p>
+                    A NASA é a agência espacial dos Estados Unidos, criada em 1958.
+                    Ela é responsável por pesquisas e missões espaciais, explorando
+                    planetas, estrelas, galáxias e outros mistérios do universo.
+                </p>
+
+                <!-- Identifico o autor e destaco seu nome -->
+                <p class="artigo-autor">Por: Estudante</p>
+
+            </div>
+
+        </div>
+
+        <!-- Crio um botão para curtir o conteúdo do meu blog -->
+        <button>
+            ❤️ <span>0</span>
+        </button>
+
+        <!-- Compartilho curiosidades sobre o espaço -->
+        <h2>Curiosidades sobre o espaço</h2>
+
+        <!-- Explico um pouco sobre o Sol -->
+        <h3>1. O Sol é uma estrela</h3>
+        <p>
+            O Sol é a estrela mais próxima da Terra e é responsável por
+            fornecer luz e calor para o nosso planeta.
+        </p>
+
+        <!-- Apresento informações sobre Marte -->
+        <h3>2. Marte é conhecido como planeta vermelho</h3>
+        <p>
+            Marte possui uma aparência avermelhada por causa do ferro
+            presente em seu solo. Ele é um dos principais alvos das
+            pesquisas espaciais.
+        </p>
+
+        <!-- Explico a influência da Lua -->
+        <h3>3. A Lua influencia as marés</h3>
+        <p>
+            A força gravitacional da Lua influencia os oceanos da Terra,
+            contribuindo para o movimento das marés.
+        </p>
+
+        <!-- Falo sobre as missões espaciais da NASA -->
+        <h2>Exploração espacial</h2>
+        <p>
+            A NASA desenvolve missões para estudar o universo. Um exemplo
+            é o programa Artemis, que busca levar astronautas novamente
+            à Lua e preparar futuras explorações de Marte.
+        </p>
+
+        <!-- Compartilho uma curiosidade sobre o universo -->
+        <h2>Você sabia?</h2>
+        <p>
+            O universo possui bilhões de galáxias, e cada uma pode conter
+            bilhões de estrelas. Ainda existem muitos mistérios que os
+            cientistas estão tentando descobrir!
+        </p>
+
+        <!-- Explico a importância de estudar o espaço -->
+        <h2>Por que estudar o espaço?</h2>
+        <p>
+            Estudar o espaço ajuda a compreender melhor o nosso planeta,
+            desenvolver novas tecnologias e descobrir mais sobre a origem
+            do universo.
+        </p>
+
+    </main>
+
+    <!-- Crio o rodapé do meu blog -->
+    <footer>
+        <p>Blog NASA - Explorando o conhecimento além da Terra.</p>
+    </footer>
+
+    <!-- Inicio o JavaScript para adicionar interatividade ao meu blog -->
+    <script>
+
+        // Seleciono o botão de curtida da minha página
+        const botao = document.querySelector("button");
+
+        // Identifico quando alguém clica no botão
+        botao.addEventListener("click", botaoClicado);
+
+        // Crio uma função para executar quando o botão for clicado
+        function botaoClicado() {
+
+            // Seleciono o número que aparece dentro do botão
+            let texto = botao.querySelector("span");
+
+            // Aumento o contador de curtidas em um a cada clique
+            texto.textContent++;
+
+        }
+
+    </script>
+
+</body>
+</html>
